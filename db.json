@@ -1,0 +1,10 @@
+{
+  "projects": [
+    { "id": "1", "name": "TaskFlow Web", "color": "#3498db" },
+    { "id": "2", "name": "Mobile App", "color": "#e74c3c" },
+    { "id": "3", "name": "API Backend", "color": "#2ecc71" }
+  ],
+  "users": [
+    { "id": "1", "email": "admin@taskflow.com", "password": "password123", "name": "Admin" }
+  ]
+}
